@@ -16,14 +16,18 @@ When a focus session ends, a prompt asks what you worked on and, optionally, a p
 
 The dashboard shows focus time and session count for today and for this week (weeks start on Sunday), a day streak, a bar chart of minutes per day, and time and sessions per project for the week. Below that is the full session list, where you can delete single sessions. Export CSV downloads every session with date, time, project, note and minutes.
 
-## Run it
+## Quick start
 
 ```bash
 git clone https://github.com/samiali38183/focuslog.git
 cd focuslog
 ```
 
-Open [`index.html`](index.html) in a browser. The timer, dashboard, and storage code are all in that file.
+Open [`index.html`](index.html) in a browser and follow the steps under [Try it](#try-it).
+
+## Design
+
+The timer, dashboard and storage code all live in that one file. The dashboard computes totals from saved session records in browser storage.
 
 ## Where the data lives
 
